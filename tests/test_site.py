@@ -271,6 +271,17 @@ class NotFound(unittest.TestCase):
         html = read("404.html")
         main = re.search(r"<main>(.*?)</main>", html, re.S).group(1)
         self.assertIn('href="/"', main)
+        self.assertIn("k9-hero-ripple", main)
+        self.assertIn("Nothing here but paw prints", text(main))
+
+    def test_internal_links_end_in_a_slash(self):
+        # A slashless link 301s to the slashed URL; Search Console flags each one.
+        for root, _, files in os.walk(PUBLIC):
+            for name in files:
+                if name.endswith(".html"):
+                    with open(os.path.join(root, name), encoding="utf-8") as f:
+                        bad = re.findall(r'href="(/[\w/-]*[\w-])"', f.read())
+                    self.assertEqual(bad, [], os.path.relpath(os.path.join(root, name), PUBLIC))
 
 
 class SeedPosts(unittest.TestCase):

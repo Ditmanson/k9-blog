@@ -1,8 +1,17 @@
 {{ define "main" }}
-<section class="section">
+<section class="k9-hero-ripple k9-notfound">
+  <svg class="k9-ripple" viewBox="0 0 800 800" aria-hidden="true" focusable="false">
+    <circle class="k9-ripple-drop" cx="400" cy="400" r="9"/>
+    <circle cx="400" cy="400" r="60"/><circle cx="400" cy="400" r="130"/><circle cx="400" cy="400" r="210"/><circle cx="400" cy="400" r="300"/><circle cx="400" cy="400" r="395"/>
+  </svg>
   <div class="container">
-    <h1 class="k9-h2">Nothing here but paw prints</h1>
-    <p class="k9-body">That page doesn&rsquo;t exist. griz.sh started fresh as {{ site.Title }}, so older links won&rsquo;t work. <a class="k9-textlink" href="{{ "/" | relURL }}">See the latest posts</a>.</p>
+    <p class="k9-kicker">404: page not found</p>
+    <h1 class="k9-h2 k9-notfound-title">Nothing here but paw prints</h1>
+    <p class="k9-body">That page doesn&rsquo;t exist. griz.sh started fresh as {{ site.Title }}, so older links won&rsquo;t work.</p>
+    <div class="buttons mt-5">
+      <a class="button is-warning is-medium" href="{{ "/" | relURL }}">See the latest posts</a>
+      <a class="button is-medium is-light is-outlined" href="https://k9-communication.com/">Train with me</a>
+    </div>
   </div>
 </section>
 {{ end }}
