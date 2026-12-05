@@ -416,14 +416,17 @@ class SeedPosts(unittest.TestCase):
                      "https://www.youtube.com/@SummerlandDogTraining", "https://www.youtube.com/@dr.melanieuhde",
                      "https://caninedecoded.com/", "https://www.shieldk9online.com/",
                      "https://www.youtube.com/@cherryhoggs2599", "https://www.youtube.com/@loneduckoutfitters",
-                     "https://www.youtube.com/@STSK9"):
+                     "https://www.youtube.com/@STSK9", "https://university.leerburg.com/",
+                     "https://www.youtube.com/@shieldk9", "https://www.stonniedennis.com/",
+                     "https://www.cherryhoggs.com/", "https://onlineuniversity.stsk9.com/",
+                     "https://loneduck.podia.com/"):
             self.assertIn(f'href="{href}"', html)
         for claim in ("$70 a month", "GOAT", "tracking", "PhD", "building drive", "negative punishment",
                       "bird dog", "force free"):
             self.assertIn(claim, text(html))
         self.assertRegex(html, r'href="?https://k9-communication\.com/')
         logos = re.findall(r'<a class="?k9-source-logo"? href="?([^" >]+)"?[^>]*>\s*<img src="?/images/resources/([a-z0-9-]+)\.jpg"? alt="?[^">]+', html)
-        self.assertEqual(len(logos), 8)
+        self.assertEqual(len(logos), 9)
         for _, name in logos:
             self.assertTrue(os.path.exists(os.path.join(ROOT, "static/images/resources", f"{name}.jpg")), name)
 
