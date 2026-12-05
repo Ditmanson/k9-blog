@@ -409,6 +409,20 @@ class SeedPosts(unittest.TestCase):
         self.assertIn('href="/posts/escape-and-avoidance/"', html)
         self.assertIn('href="/posts/food-and-play/"', html)
 
+    def test_online_resources_lists_who_i_learn_from(self):
+        self.assertEqual(self.posts["online-training-resources"]["category"], "Training")
+        html = read("posts/online-training-resources/index.html")
+        for href in ("https://michaelellisschool.com/my-content/", "https://www.youtube.com/@StonnieDennis",
+                     "https://www.youtube.com/@SummerlandDogTraining", "https://www.youtube.com/@dr.melanieuhde",
+                     "https://caninedecoded.com/", "https://www.shieldk9online.com/",
+                     "https://www.youtube.com/@cherryhoggs2599", "https://www.youtube.com/@loneduckoutfitters",
+                     "https://www.youtube.com/@STSK9"):
+            self.assertIn(f'href="{href}"', html)
+        for claim in ("$70 a month", "GOAT", "tracking", "PhD", "building drive", "negative punishment",
+                      "bird dog", "force free"):
+            self.assertIn(claim, text(html))
+        self.assertRegex(html, r'href="?https://k9-communication\.com/')
+
     def test_flat_collar_means_a_job(self):
         html = read("posts/flat-collar/index.html")
         for claim in ("Flat Collars: Not Exactly Useless", "air scent", "fur saver", "tracking, not trailing",
