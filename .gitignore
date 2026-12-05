@@ -1,6 +1,6 @@
 node_modules/
 public/
-resources/
+/resources/
 .hugo_build.lock
 __pycache__/
 *.pyc

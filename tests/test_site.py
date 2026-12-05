@@ -422,6 +422,10 @@ class SeedPosts(unittest.TestCase):
                       "bird dog", "force free"):
             self.assertIn(claim, text(html))
         self.assertRegex(html, r'href="?https://k9-communication\.com/')
+        logos = re.findall(r'<a class="?k9-source-logo"? href="?([^" >]+)"?[^>]*>\s*<img src="?/images/resources/([a-z0-9-]+)\.jpg"? alt="?[^">]+', html)
+        self.assertEqual(len(logos), 8)
+        for _, name in logos:
+            self.assertTrue(os.path.exists(os.path.join(ROOT, "static/images/resources", f"{name}.jpg")), name)
 
     def test_flat_collar_means_a_job(self):
         html = read("posts/flat-collar/index.html")

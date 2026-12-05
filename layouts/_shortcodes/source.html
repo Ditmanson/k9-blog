@@ -1,0 +1,5 @@
+{{- /* {{< source img="name" href="url" alt="..." >}}[link](url){{< /source >}}: a source's logo, from static/images/resources/, beside its links. */ -}}
+<div class="k9-source">
+  <a class="k9-source-logo" href="{{ .Get "href" }}"><img src="/images/resources/{{ .Get "img" }}.jpg" alt="{{ .Get "alt" }}" width="72" height="72" loading="lazy"></a>
+  <div class="k9-source-links">{{ .Inner | .Page.RenderString }}</div>
+</div>

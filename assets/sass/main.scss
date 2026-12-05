@@ -296,6 +296,21 @@ h1, h2, h3, h4, h5, h6,
   text-underline-offset: 0.15em;
 }
 
+// A source's logo beside its links (layouts/_shortcodes/source.html)
+.k9-source { display: flex; align-items: center; gap: 1rem; margin-block: 0.75rem 1rem; }
+.k9-source-logo { flex: none; }
+.k9-source-logo img {
+  display: block;
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--k9-gold);
+  background: #fff;
+}
+.k9-source-links { min-width: 0; overflow-wrap: anywhere; }
+.k9-source-links p { margin: 0; }
+
 // YouTube player (layouts/_shortcodes/youtube.html)
 .k9r-video { margin-block: 1.5rem; }
 .k9r-thumb {
