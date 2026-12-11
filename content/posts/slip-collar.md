@@ -34,4 +34,4 @@ For the best use, put it up high, by the ears.
 
 {{< youtube CG1COnY4bFw >}}
 
-Want to learn to use one? [Work with me on escape and avoidance](https://k9-communication.com/services/escape-and-avoidance-training/).
+Want to learn to use one? [Work with me on the leash](https://k9-communication.com/services/master-the-leash/).

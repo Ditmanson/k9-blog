@@ -154,4 +154,4 @@ Eat your vegetables, then you get dessert. For dogs, escape and avoidance is the
 
 I have trained a dog with only food and play: [Everest](/posts/denali/#her-crews), my old German Shepherd. He passed his AKC Canine Good Citizen test in 2020. It can be done, it just takes more management than pairing it with [escape and avoidance](/posts/escape-and-avoidance/).
 
-Want to play? [Work with me on food and play training](https://k9-communication.com/services/food-and-play-training/).
+Want to play? [Work with me on a recall](https://k9-communication.com/services/zero-to-bulletproof-recall/), or [the whole foundation](https://k9-communication.com/services/obedience-fundamentals/).
