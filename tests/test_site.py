@@ -409,6 +409,14 @@ class SeedPosts(unittest.TestCase):
         self.assertIn('href="/posts/escape-and-avoidance/"', html)
         self.assertIn('href="/posts/food-and-play/"', html)
 
+    def test_recall_belts_go_white_to_black(self):
+        self.assertEqual(self.posts["recall-white-belt-to-black-belt"]["category"], "Training")
+        html = read("posts/recall-white-belt-to-black-belt/index.html")
+        belts = [text(html).index(f"{b} belt") for b in ("White", "Blue", "Purple", "Brown", "Black")]
+        self.assertEqual(belts, sorted(belts))
+        for slug in ("food-and-play", "escape-and-avoidance", "prong-collar", "e-collar"):
+            self.assertIn(f'href="/posts/{slug}/"', html)
+
     def test_online_resources_lists_who_i_learn_from(self):
         self.assertEqual(self.posts["online-training-resources"]["category"], "Training")
         html = read("posts/online-training-resources/index.html")
