@@ -10,7 +10,7 @@ Odie is my dad's dog. He's a rescue, and he came with a history of dog fights an
 
 ## Manage first, then teach
 
-We started with muzzle training so everyone was safe around other dogs. Then we exposed him to other dogs, beginning with my dogs, Griz and Denali, also muzzled.
+We started with [muzzle training](https://k9-communication.com/faq/muzzle/) so everyone was safe around other dogs. Then we exposed him to other dogs, beginning with my dogs, Griz and Denali, also muzzled.
 
 We spent a lot of time on [markers](/posts/food-and-play/) and on redirecting with [leash pressure](/posts/escape-and-avoidance/). Instead of telling Odie "no" and hammering him once he was reactive, I applied pressure early, which kept the pressure low. Leash pressure plus obedience showed him how to manage the situation himself.
 
@@ -26,4 +26,4 @@ We layered positive reinforcement with negative reinforcement using a sendaway. 
 
 Today he's home, living happy.
 
-Got a reactive dog? [Here's his full record](https://k9-communication.com/training-records/odie-ditmanson/), and here's how to [work with me](https://k9-communication.com/book/).
+Got a reactive dog? [Here's his full record](https://k9-communication.com/training-records/odie-ditmanson/), how I approach [behavior modification](https://k9-communication.com/services/behavior-consult/), and how to [work with me](https://k9-communication.com/book/).

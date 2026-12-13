@@ -117,7 +117,7 @@ Brown belt heel, plus a title and a score from a competition. For us that's IGP:
 
 {{< rules "BH" >}}
 
-The BH is the entry ticket to IGP. The obedience part is 60 points, and you need 42 (70%) to move on to the traffic test, which is pass/fail. Full rules: [USCA IGP rulebook](https://www.germanshepherddog.com/wp-content/uploads/2025/07/USCA-IGP-Rulebook-4.0-eff-1.2025.-final-1.pdf).
+The BH is the entry ticket to IGP. The obedience part is 60 points, and you need 42 (70%) to move on to the traffic test, which is pass/fail. Here's [Griz's simulated BH trial](https://k9-communication.com/training-records/records/griz-bh-at-4-months/). Full rules: [USCA IGP rulebook](https://www.germanshepherddog.com/wp-content/uploads/2025/07/USCA-IGP-Rulebook-4.0-eff-1.2025.-final-1.pdf).
 
 | Exercise | Points |
 | -- | -- |

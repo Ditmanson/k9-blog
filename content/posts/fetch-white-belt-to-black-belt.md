@@ -114,7 +114,7 @@ Most obedience sports test the retrieve. Here's what each one asks for.
 
 {{< rules "IGP" >}}
 
-The BH has no retrieve, so it starts at IGP 1. Full rules: [USCA IGP rulebook](https://www.germanshepherddog.com/wp-content/uploads/2025/07/USCA-IGP-Rulebook-4.0-eff-1.2025.-final-1.pdf).
+The BH has no retrieve, so it starts at IGP 1. Full rules: [USCA IGP rulebook](https://www.germanshepherddog.com/wp-content/uploads/2025/07/USCA-IGP-Rulebook-4.0-eff-1.2025.-final-1.pdf). Here's [Griz learning the retrieve over a hurdle](https://k9-communication.com/training-records/records/griz-retrieve-over-hurdle/).
 
 | Exercise | IGP 1 | IGP 2 | IGP 3 |
 | -- | -- | -- | -- |

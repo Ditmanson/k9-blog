@@ -87,7 +87,7 @@ Reinforcement schedules change throughout time.
 2. **As I add negative reinforcement.** I start paying on intervals, or randomly.
 {{< /timeline >}}
 
-Here's a month of send arounds with Griz, from novice to awesome.
+Here's a month of [send arounds](https://k9-communication.com/training-records/records/send-arounds-5-to-6-months/) with Griz, from novice to awesome.
 
 {{< youtube gM7BneAEtOY >}}
 

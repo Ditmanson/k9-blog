@@ -76,9 +76,9 @@ Start article indication.
 
 {{< belt "🟣 Purple belt" >}}
 
-Our dogs know articles, and can handle corners on nice vegetation, with tracks aged 15 minutes.
+Our dogs know [articles](https://k9-communication.com/training-records/records/griz-5-months-tracking/), and can handle [corners on nice vegetation](https://k9-communication.com/training-records/records/griz-8-months-tracking/), with tracks aged 15 minutes.
 
-Now we work on different kinds of ground, age, and distance to improve our tracking skills.
+Now we work on [different kinds of ground](https://k9-communication.com/training-records/records/griz-urban-trailing-hard-pack-dirt-pile/#hard-pack-tracking), age, and distance to improve our tracking skills.
 
 If we're doing urban tracking, this is where we get confident with road crossings.
 
@@ -132,4 +132,4 @@ The full rules are in the [AKC tracking regulations](https://images.akc.org/pdf/
 
 ## So, what belt is your dog?
 
-Tell me in the comments. And if you want help earning the next stripe, [work with me](https://k9-communication.com/book/).
+Tell me in the comments. And if you want help earning the next stripe, [work with me](https://k9-communication.com/book/), or start with [scent games](https://k9-communication.com/services/scent-games/).

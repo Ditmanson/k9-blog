@@ -123,6 +123,17 @@ h1, h2, h3, h4, h5, h6,
   .k9-brand { font-size: 1.2rem; }
 }
 
+// Work with me: pinned to the right of the brand at every width.
+.navbar-brand {
+  align-items: center;
+  flex-grow: 1;
+}
+.k9-cta {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+.k9-cta .button { font-weight: 700; }
+
 // Shared type
 .k9-h2 {
   font-size: clamp(1.9rem, 3.5vw, 2.6rem);

@@ -47,6 +47,13 @@ class Scaffold(unittest.TestCase):
         self.assertIn('src="/images/logo.png"', header)
         self.assertIn('href="https://k9-communication.com/"', header)
 
+    def test_work_with_me_is_a_button_visible_on_phones(self):
+        # In the navbar-brand, not behind a burger menu, which Bulma hides on phones.
+        header = re.search(r"<header>(.*?)</header>", self.html, re.S).group(1)
+        brand = re.search(r'<div class="navbar-brand">(.*?)</nav>', header, re.S).group(1)
+        self.assertRegex(brand, r'<a href="https://k9-communication.com/" class="[^"]*\bbutton\b[^"]*">Work with me</a>')
+        self.assertNotIn("navbar-burger", header)
+
     def test_canonical_is_griz_sh(self):
         self.assertIn('<link rel="canonical" href="https://griz.sh/">', self.html)
 

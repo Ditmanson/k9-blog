@@ -153,4 +153,4 @@ All on leash. Full rules: [PSA rulebook](https://psak9-as.org/wp-content/uploads
 
 ## So, what belt is your dog?
 
-Tell me in the comments. And if you want help earning the next stripe, [let's bulletproof that recall](https://k9-communication.com/services/zero-to-bulletproof-recall/).
+Tell me in the comments. And if you want help earning the next stripe, [let's bulletproof that recall](https://k9-communication.com/services/zero-to-bulletproof-recall/), or come play recall games at a [group lesson](https://k9-communication.com/services/group-lessons/).

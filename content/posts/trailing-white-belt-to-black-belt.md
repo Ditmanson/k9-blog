@@ -99,7 +99,7 @@ Old trails, real-world starts, and heavy contamination. This dog is certificatio
 
 {{< belt "⚫ Black belt" >}}
 
-Brown belt trailing, plus a search and rescue certification. Griz is working toward both NASAR and SARDOC.
+Brown belt trailing, plus a search and rescue certification. Griz is working toward both NASAR and SARDOC. Here's her [urban trailing](https://k9-communication.com/training-records/records/griz-urban-trailing-hard-pack-dirt-pile/#urban-search-and-rescue-trailing).
 
 {{< rules "SARDOC certification" >}}
 
@@ -116,4 +116,4 @@ Brown belt trailing, plus a search and rescue certification. Griz is working tow
 
 ## So, what belt is your dog?
 
-It's practice for the day one of your kids really does wander off. Tell me in the comments. And if you want help earning the next stripe, [work with me](https://k9-communication.com/book/).
+It's practice for the day one of your kids really does wander off. Tell me in the comments. And if you want help earning the next stripe, [work with me](https://k9-communication.com/book/), or start with [scent games](https://k9-communication.com/services/scent-games/).

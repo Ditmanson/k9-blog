@@ -90,7 +90,7 @@ Let your dog do what they were bred to do. Usually that means a safe, appropriat
 | Pull, like a husky | Go bikejoring |
 | Herd | Work a frisbee |
 
-**The easiest one is a scent game.** Hide a ball or some food and let your dog find it. You can work the nose every day, even with a puppy. Here's [Griz](/posts/griz/) learning detection at 13 weeks. Look how tiny she is!
+**The easiest one is a scent game.** Hide a ball or some food and let your dog find it. You can work the nose every day, even with a puppy. Here's [Griz](/posts/griz/) [learning detection at 13 weeks](https://k9-communication.com/training-records/records/griz-13-weeks-detection/). Look how tiny she is!
 
 {{< youtube OMz0ydyU4aE >}}
 
@@ -98,7 +98,7 @@ Let your dog do what they were bred to do. Usually that means a safe, appropriat
 
 {{< youtube V2qxq1B5FCA >}}
 
-**And chasing a ball can be training.** This is fetch with obedience mixed in.
+**And chasing a ball can be training.** This is [fetch with obedience](https://k9-communication.com/training-records/records/fetch-obedience/) mixed in.
 
 {{< youtube T1SEeIjxmkI >}}
 
@@ -126,7 +126,7 @@ Chill is not the same as relax. Chill training teaches a dog to be chill even wh
 | I use | No rewards, light pressure if needed | Food or play |
 | They learn | It's time to be off | I can be excited and still settle |
 
-Here's chill training in my shed while I listen to an audiobook. I do it in the house during a movie, too, or by the fire when we have company and my dogs are acting a fool.
+Here's [chill training](https://k9-communication.com/training-records/records/teaching-dogs-to-chill/) in my shed while I listen to an audiobook. I do it in the house during a movie, too, or by the fire when we have company and my dogs are acting a fool.
 
 {{< youtube 8OSB7PCRLQE >}}
 
@@ -149,4 +149,4 @@ Here's four sessions of forced fetch with Griz. The point isn't the fetch. It's 
 
 {{< youtube SnMAGTHxG2Y >}}
 
-Want help being your dog's perfect human? [Work with me](https://k9-communication.com/book/).
+Want help being your dog's perfect human? [Work with me](https://k9-communication.com/book/), or start with [scent games](https://k9-communication.com/services/scent-games/).

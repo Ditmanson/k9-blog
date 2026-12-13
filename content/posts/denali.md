@@ -62,7 +62,7 @@ She's really good for teaching kids how to use a leash. She responds so well to 
 
 Her training could be done. She's older, and she's well-mannered in every situation. But she got jealous of [Griz's](/posts/griz/) training and she asks for more, so I keep giving it to her. Lately we've been working on force fetch [stress training](/posts/escape-and-avoidance/), and I'll post it to her training records when we're done.
 
-She crashes a lot of Griz's sessions, too. Here she is on a full lure for a sendaway, a drill she didn't know. She's learned from me before and understands luring pretty well, so she makes it look a little easier than it is with a green dog.
+She crashes a lot of Griz's sessions, too. Here she is on a full lure for a [sendaway](https://k9-communication.com/training-records/records/sendaway-beginner/), a drill she didn't know. She's learned from me before and understands luring pretty well, so she makes it look a little easier than it is with a green dog.
 
 {{< youtube dpQ54WdbfTg >}}
 
@@ -81,4 +81,4 @@ And here's her new crew, back when [Griz](/posts/griz/) was little.
 
 ## See how she got here
 
-[Dig through Denali's training records](https://k9-communication.com/training-records/denali/), or [work with me](https://k9-communication.com/book/) and your dog.
+[Dig through Denali's training records](https://k9-communication.com/training-records/denali/), or [work with me](https://k9-communication.com/book/) and your dog, [kids included](https://k9-communication.com/services/fundamentals-with-kids/).
