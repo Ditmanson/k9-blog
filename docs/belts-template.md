@@ -3,6 +3,10 @@
 Copy into `newcontent.md`, one per command (sit/down/stand, place/load, fetch, find/track/trail).
 Skip any heading that doesn't fit the command. Then ask Claude to "review the new content".
 
+In the Post, each belt collapses: wrap it in `{{< belt "⚪ White belt" >}}` ... `{{< belt-end >}}`
+(black belt: `{{< belt "⚫ Black belt" open >}}`), and each title's requirements under black belt in
+`{{< rules "IGP" >}}` ... `{{< rules-end >}}`. Leave blank lines around each marker.
+
 ```markdown
 # Title <command> whitebelt-to-blackbelt
 

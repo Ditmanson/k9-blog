@@ -12,7 +12,14 @@ Ask a dog owner whether their dog comes when called, and you'll usually get an a
 
 So I've started evaluating dogs, and their techniques, the way a jiu jitsu coach evaluates a student. This is the first in a series, and it starts with the skill everything else depends on.
 
-## ⚪ White belt
+| Belt | Your dog |
+| -- | -- |
+| 🔵 Blue | Comes on cue. Kind of. Too slow, or not everywhere. |
+| 🟣 Purple | Fast, bulletproof. Comes to front or heel. Cue wakes them from a nap. |
+| 🟤 Brown | Recall with style. Any family member, any place. |
+| ⚫ Black | Brown belt + competition title. |
+
+{{< belt "⚪ White belt" >}}
 
 Fresh off the street. We can't assume this dog knows *anything*.
 
@@ -38,7 +45,9 @@ More on all of it in [food and play](/posts/food-and-play/).
 
 The vibe here is patience and discomfort, not pain and intensity. We're not punishing the dog. We're guiding them.
 
-## 🔵 Blue belt
+{{< belt-end >}}
+
+{{< belt "🔵 Blue belt" >}}
 
 This dog has a recall. Kind of.
 
@@ -57,7 +66,9 @@ The move here: **pick one piece of the recall and fix it.** Just one.
 - Maybe start moving back to a [slip collar](/posts/slip-collar/) for the stuff the dog knows well.
 - Kids over a certain age can start initial leash yielding.
 
-## 🟣 Purple belt
+{{< belt-end >}}
+
+{{< belt "🟣 Purple belt" >}}
 
 Now we're cooking. Drive, plus a bulletproof recall. This dog is cool with frustration drills, and a verbal cue can switch them on from a nap.
 
@@ -65,7 +76,9 @@ Time for **finish work.** Let's add some style. Instead of "come to my general a
 
 Younger kids can call the dog now too, and we can expect it to work in certain environments.
 
-## 🟤 Brown belt
+{{< belt-end >}}
+
+{{< belt "🟤 Brown belt" >}}
 
 This dog recalls *with style*. To every family member they're expected to work with. In any environment. They've mastered recall, full stop.
 
@@ -73,9 +86,70 @@ Our recall is so good our dogs seem to read our mind. Honestly, sometimes it's k
 
 From here, we work on whatever's fun. Nothing's holding us back. We go looking for new, harder ways to recall, and the dog beats our expectations every time.
 
-## ⚫ Black belt
+{{< belt-end >}}
+
+{{< belt "⚫ Black belt" >}}
 
 Brown belt recall, plus a title and a score from a competition. This dog has earned the right to be called a champion.
+
+Every obedience sport tests the recall. Here's what each one asks for.
+
+{{< rules "BH and IGP" >}}
+
+Full rules: [USCA IGP rulebook](https://www.germanshepherddog.com/wp-content/uploads/2025/07/USCA-IGP-Rulebook-4.0-eff-1.2025.-final-1.pdf).
+
+| Exercise | BH | IGP 1 | IGP 2 | IGP 3 |
+| -- | -- | -- | -- | -- |
+| Down out of motion, recall from 30 paces | 10 | 10 | 10 | 10, out of a run |
+| Stand out of motion, recall from 30 paces | | | | 10, out of a run |
+
+The dog comes fast and straight to a front, then finishes to heel, around you or with a flip.
+
+{{< rules-end >}}
+
+{{< rules "AKC obedience" >}}
+
+Full rules: [AKC obedience regulations](https://images.akc.org/pdf/rulebooks/RO2999.pdf).
+
+| Title | Recall exercises |
+| -- | -- |
+| CD (Novice) | Recall: 30 points, to a front and finish |
+| CDX (Open) | Drop on recall: 30 points, the dog downs halfway in on your cue |
+| UD (Utility) | Signal exercise, and the moving stand, which ends with a recall straight to heel |
+
+{{< rules-end >}}
+
+{{< rules "AKC rally" >}}
+
+Recalls show up as signs on the course: call to front, and finishes back to heel. Full rules: [AKC rally regulations](https://images.akc.org/pdf/Rally_Regulations_and_Judges_Guidelines.pdf).
+
+{{< rules-end >}}
+
+{{< rules "French Ring" >}}
+
+The hardest recall in dog sports. Full rules: [NARA French Ring rules](https://ringsport.org/wp-content/uploads/2024/03/NARA-Rules-2023-final-March-2024.pdf).
+
+| Exercise | Ring 3 |
+| -- | -- |
+| Stopped attack: the dog is sent at a menacing decoy, then called off before the bite | 20 |
+| Send away: 30 meters out, then recalled to heel | 12 |
+
+At every level, the dog is called back to heel after each exercise with one command, or one blow of a whistle.
+
+{{< rules-end >}}
+
+{{< rules "PSA PDC" >}}
+
+All on leash. Full rules: [PSA rulebook](https://psak9-as.org/wp-content/uploads/2019/08/PSA-Rule-Book.pdf).
+
+| Exercise | Points |
+| -- | -- |
+| Recall, from a sit, down, or stand out of motion | 7 |
+| Finish: a front and finish, or straight to heel | 3 |
+
+{{< rules-end >}}
+
+{{< belt-end >}}
 
 ## So, what belt is your dog?
 

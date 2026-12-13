@@ -555,3 +555,42 @@ $k9-tones: (
 @keyframes k9-ripple-out {
   from { transform: scale(0.2); opacity: 0; }
 }
+
+// Belts series: each belt, and each title's requirements, collapse under their headings
+// (layouts/_shortcodes/belt.html, rules.html)
+.k9-belt {
+  margin-block: 0.75rem;
+  border: 1px solid var(--bulma-scheme-main-ter);
+  border-left: 4px solid var(--k9-gold);
+  border-radius: 6px;
+}
+.k9-belt > summary,
+.k9-rules > summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  list-style: none;
+}
+.k9-belt > summary::-webkit-details-marker,
+.k9-rules > summary::-webkit-details-marker { display: none; }
+.k9-belt > summary::after,
+.k9-rules > summary::after {
+  content: "+";
+  margin-left: auto;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+.k9-belt[open] > summary::after,
+.k9-rules[open] > summary::after { content: "−"; }
+.k9-belt > summary { padding: 0.75rem 1rem; }
+.content .k9-belt > summary h2 { margin: 0; }
+.k9-belt-body { padding: 0 1rem 0.5rem; }
+.k9-rules {
+  margin-block: 0.5rem;
+  border-top: 1px solid var(--bulma-scheme-main-ter);
+}
+.k9-rules > summary { padding-block: 0.5rem; }
+.content .k9-rules > summary h3 { margin: 0; }
+// Wide requirement tables scroll on their own at phone width, not the page
+.k9-belt-body table { display: block; max-width: 100%; overflow-x: auto; }
