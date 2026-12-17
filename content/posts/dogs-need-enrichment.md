@@ -149,4 +149,4 @@ Here's four sessions of forced fetch with Griz. The point isn't the fetch. It's 
 
 {{< youtube SnMAGTHxG2Y >}}
 
-Want help being your dog's perfect human? [Work with me](https://k9-communication.com/book/), or start with [scent games](https://k9-communication.com/services/scent-games/).
+Want help being your dog's perfect human? [Work with me](https://k9-communication.com/book/), or start with [tracking](https://k9-communication.com/services/tracking-white-belt-to-black-belt/).

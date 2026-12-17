@@ -66,4 +66,4 @@ Off-leash freedom, and that means more [enrichment](/posts/dogs-need-enrichment/
 
 {{< youtube cFSE0V6iDTQ >}}
 
-Want to ditch the leash safely? [Work with me on e-collar training](https://k9-communication.com/services/e-collar-bootcamp/).
+Want to ditch the leash safely? [Work with me](https://k9-communication.com/book/).

@@ -81,4 +81,4 @@ And here's her new crew, back when [Griz](/posts/griz/) was little.
 
 ## See how she got here
 
-[Dig through Denali's training records](https://k9-communication.com/training-records/denali/), or [work with me](https://k9-communication.com/book/) and your dog, [kids included](https://k9-communication.com/services/fundamentals-with-kids/).
+[Dig through Denali's training records](https://k9-communication.com/training-records/denali/), or [work with me](https://k9-communication.com/book/) and your dog, kids included.

@@ -164,51 +164,6 @@ class Level(unittest.TestCase):
         self.assertIn("go up", text(figure))
 
 
-class Belts(unittest.TestCase):
-    @classmethod
-    def setUpClass(cls):
-        body = (
-            'Intro.\n\n'
-            '{{< belt "⚪ White belt" >}}\n\n**Lure** it.\n\n{{< youtube cFSE0V6iDTQ >}}\n\n{{< belt-end >}}\n\n'
-            '{{< belt "⚫ Black belt" open >}}\n\nA title.\n\n'
-            '{{< rules "IGP" >}}\n\n| Exercise | Points |\n| -- | -- |\n| Heel | 15 |\n\n{{< rules-end >}}\n\n'
-            '{{< belt-end >}}\n\nOutro.')
-        cls.tmp, result = build_posts({"belts.md": post("[Training]", body)})
-        cls.addClassCleanup(shutil.rmtree, cls.tmp, ignore_errors=True)
-        if result.returncode:
-            raise AssertionError(result.stdout + result.stderr)
-        with open(os.path.join(cls.tmp, "public/posts/belts/index.html"), encoding="utf-8") as f:
-            cls.html = f.read()
-
-    def belts(self):
-        return re.findall(r'<details class="?k9-belt"?( open)?>\s*<summary><h2 id="?([^">]+)"?>(.*?)</h2></summary>',
-                          self.html, re.S)
-
-    def test_each_belt_collapses_under_its_heading(self):
-        self.assertEqual([(o, text(t)) for o, _, t in self.belts()],
-                         [("", "⚪ White belt"), (" open", "⚫ Black belt")])
-
-    def test_belt_headings_keep_their_anchors(self):
-        self.assertEqual([i for _, i, _ in self.belts()], ["white-belt", "black-belt"])
-
-    def test_belt_body_renders_markdown_and_shortcodes(self):
-        white = self.html.split("White belt")[1].split("Black belt")[0]
-        self.assertIn("<strong>Lure</strong>", white)
-        self.assertIn("cFSE0V6iDTQ", white)
-
-    def test_title_requirements_collapse_inside_black_belt(self):
-        black = self.html.split("Black belt")[1]
-        rules = re.search(r'<details class="?k9-rules"?>\s*<summary><h3 id="?igp"?>IGP</h3></summary>(.*?)</details>',
-                          black, re.S)
-        self.assertIsNotNone(rules)
-        self.assertIn("<table>", rules.group(1))
-
-    def test_intro_and_outro_stay_open(self):
-        main = self.html.split("<main>")[1].split("</main>")[0]
-        self.assertLess(main.index("Intro."), main.index("k9-belt"))
-        self.assertGreater(main.index("Outro."), main.rindex("</details>"))
-
-
 class CategoryRule(unittest.TestCase):
     def test_build_fails_without_exactly_one_known_category(self):
         for categories in ("[]", "[Gear, Dogs]", "[Cats]"):
@@ -297,6 +252,8 @@ class Comments(unittest.TestCase):
         for slug in os.listdir(os.path.join(PUBLIC, "posts")):
             if os.path.isdir(os.path.join(PUBLIC, "posts", slug)) and slug != "page":
                 html = read(f"posts/{slug}/index.html")
+                if 'http-equiv="refresh"' in html:
+                    continue  # moved Post: redirect stub, no page to comment on
                 self.assertIn('id="comments"', html, slug)
                 self.assertIn('id="commentForm"', html, slug)
 
@@ -461,27 +418,17 @@ class SeedPosts(unittest.TestCase):
         self.assertIn('href="/posts/escape-and-avoidance/"', html)
         self.assertIn('href="/posts/food-and-play/"', html)
 
-    def test_belts_go_white_to_black(self):
-        for skill in ("recall", "fetch", "obedience-positions"):
-            with self.subTest(skill=skill):
-                slug = f"{skill}-white-belt-to-black-belt"
-                self.assertEqual(self.posts[slug]["category"], "Training")
-                self.assertIn("belts series", self.posts[slug]["tags"])
+    def test_belts_series_moved_to_the_business_site(self):
+        for old, new in (("recall", "recall"), ("fetch", "fetch"), ("obedience-positions", "stay")):
+            with self.subTest(skill=old):
+                slug = f"{old}-white-belt-to-black-belt"
+                self.assertNotIn(slug, self.posts)
                 html = read(f"posts/{slug}/index.html")
-                belts = re.findall(r'<summary><h2 id="?([a-z]+)-belt"?>', html)
-                self.assertEqual(belts, ["white", "blue", "purple", "brown", "black"])
-                for other in ("food-and-play", "escape-and-avoidance", "prong-collar"):
-                    self.assertIn(f'href="/posts/{other}/', html)
-                self.assertIn("k9-communication.com/services/", html)
-                opened = re.findall(r'<details class="?k9-belt"?( open)?>', html)
-                self.assertEqual(opened, ["", "", "", "", ""])
-                main = html.split("<main>")[1]
-                glance = main[main.index("<table>"):main.index("</table>")]
-                self.assertLess(main.index("<table>"), main.index("k9-belt"))
-                rows = [text(r) for r in re.findall(r"<tr>(.*?)</tr>", glance, re.S)[1:]]
-                self.assertEqual([r.split()[1] for r in rows], ["Blue", "Purple", "Brown", "Black"])
-                black = html.split('id="black-belt"')[1]
-                self.assertGreater(len(re.findall(r'<details class="?k9-rules"?>', black)), 0)
+                url = f"https://k9-communication.com/services/{new}-white-belt-to-black-belt/"
+                self.assertIn(f'http-equiv="refresh" content="0; url={url}"', html)
+                self.assertIn('content="noindex"', html)
+        for draft in ("heeling", "tracking", "trailing"):
+            self.assertFalse(os.path.exists(os.path.join("content/posts", f"{draft}-white-belt-to-black-belt.md")))
 
     def test_online_resources_lists_who_i_learn_from(self):
         self.assertEqual(self.posts["online-training-resources"]["category"], "Training")

@@ -170,4 +170,4 @@ When safety comes with food or play, the brain switches faster from cortisol to 
 
 Food and play makes it fun. Escape and avoidance makes it reliable. Layer them and you get the best of both.
 
-Want to learn it the safe way? [Work with me on the leash](https://k9-communication.com/services/master-the-leash/), or [bulletproof a recall](https://k9-communication.com/services/zero-to-bulletproof-recall/).
+Want to learn it the safe way? [Work with me on the leash](https://k9-communication.com/services/heeling-white-belt-to-black-belt/), or [bulletproof a recall](https://k9-communication.com/services/recall-white-belt-to-black-belt/).

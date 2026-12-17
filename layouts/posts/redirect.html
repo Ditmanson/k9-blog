@@ -1,0 +1,12 @@
+{{- /* A moved Post: front matter `layout: redirect` and `redirect: <url>`. Sends old links (and printed QR codes) to the new home. */ -}}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ .Title }}</title>
+<link rel="canonical" href="{{ .Params.redirect }}">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={{ .Params.redirect }}">
+</head>
+<body><p>This moved to <a href="{{ .Params.redirect }}">{{ .Params.redirect }}</a>.</p></body>
+</html>

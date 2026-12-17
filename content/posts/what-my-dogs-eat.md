@@ -42,4 +42,4 @@ They get all kinds of treats, and I usually share what I'm eating. Griz gets mos
 
 {{< youtube gZd-anFsCvc >}}
 
-Food is a great paycheck, too. Want help with your dog's feeding and training schedule? [Work with me on managing a good home](https://k9-communication.com/services/managing-a-good-home/).
+Food is a great paycheck, too. Want help with your dog's feeding and training schedule? [Work with me](https://k9-communication.com/book/).

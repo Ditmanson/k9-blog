@@ -39,4 +39,4 @@ When the live ring is pulled tight, it closes the martingale and provides pressu
 
 I often keep a short little leash on it for emergencies. When I'm walking and need to deal with something quick, it's right there.
 
-Want a hand with leash pressure? [Work with me on the leash](https://k9-communication.com/services/master-the-leash/).
+Want a hand with leash pressure? [Work with me on the leash](https://k9-communication.com/services/heeling-white-belt-to-black-belt/).

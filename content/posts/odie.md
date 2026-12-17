@@ -26,4 +26,4 @@ We layered positive reinforcement with negative reinforcement using a sendaway. 
 
 Today he's home, living happy.
 
-Got a reactive dog? [Here's his full record](https://k9-communication.com/training-records/odie-ditmanson/), how I approach [behavior modification](https://k9-communication.com/services/behavior-consult/), and how to [work with me](https://k9-communication.com/book/).
+Got a reactive dog? [Here's his full record](https://k9-communication.com/training-records/odie-ditmanson/), how I approach [behavior modification](https://k9-communication.com/services/behavior-modification/), and how to [work with me](https://k9-communication.com/book/).
