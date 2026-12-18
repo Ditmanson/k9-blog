@@ -395,7 +395,8 @@ class SeedPosts(unittest.TestCase):
         html = read("posts/e-collar/index.html")
         self.assertNotRegex(text(html), r"(?i)punish|superstitio|changed my mind")
         self.assertIn("E-Collars: The Invisible Leash", text(html))
-        self.assertIn('class="k9-level"', html)
+        self.assertNotRegex(text(html), r"(?i)collar-dumb|collar-savvy|go up if")
+        self.assertNotIn('class="k9-level"', html)
         self.assertIn("Ki8EG31XYqU", self.posts["e-collar"]["card"])
 
     def test_what_my_dogs_eat_is_dinner_once_a_day(self):

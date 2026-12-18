@@ -36,29 +36,9 @@ That's the rule: the dog should understand leash pressure before we start on the
 
 I promote collar neutralization. That's a period of time where dogs wear the collar without it being used, so they have time to get used to it. Typically they're a bit irritating and itchy at first.
 
-## Start low
+## Keep it low
 
-I typically work at 15% power and go up if the dog doesn't respond.
-
-{{< level 15 >}}
-
-Where you end up depends on:
-
-- **The dog.** They're all different.
-- **The environment.** How much stimulation is it competing with?
-- **Desensitization.** How much has the dog been through?
-
-## It doesn't have to be a secret
-
-There's more than one way to do this. Some trainers keep the collar a secret, so the dog never learns where the stim comes from. I prefer my dogs knowing it comes from the collar.
-
-| | Kept secret | What I prefer |
-| -- | -- | -- |
-| Also called | Collar-dumb | Collar-savvy |
-| The dog knows it's the collar | No | Yes |
-| Can you switch later? | Yes | No, they can't unlearn it |
-
-When they know, they have a say. They can move with the pressure and turn it off, or avoid it completely.
+Light, controlled stims. Same as the prong: negative reinforcement with light pressure, for safety and clarity.
 
 ## What it buys you
 
