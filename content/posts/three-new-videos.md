@@ -1,5 +1,5 @@
 ---
-title: "New Videos: Leash Yielding, Force Fetch, and a 5-Minute Workout"
+title: "December 20, 2026: Leash Yielding, Force Fetch, and a 5-Minute Workout"
 date: 2026-12-20T14:00:00-07:00
 categories: [Training]
 tags: [youtube, griz, denali, leash pressure, force fetch, impulse control, tracking, e-collar, fetch]
