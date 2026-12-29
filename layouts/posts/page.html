@@ -10,17 +10,26 @@
       <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
       {{ range .GetTerms "categories" }}&middot; <a class="k9-category" href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}
     </p>
+    {{- /* Like k9-communication.com: the pine top, then each ## section on its own
+           full-width band, black then pine; tags and comments take the next turn. */ -}}
+    {{- $b := partial "bands.html" (dict "content" .Content) -}}
+    {{- $tone := slice "k9-on-black" "k9-on-pine" -}}
     <div class="content k9-body">
-      {{ .Content }}
+      {{ $b.intro | safeHTML }}
+      {{- range $i, $c := $b.bands }}
+      <div class="k9-bleed {{ index $tone (mod $i 2) }}">{{ $c | safeHTML }}</div>
+      {{- end }}
     </div>
-    {{ with .GetTerms "tags" }}
-      <ul class="k9-tags" aria-label="Tags">
-        {{ range . }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
-      </ul>
-    {{ end }}
-    <div class="k9-comments">
-      {{ partial "comments.html" . }}
-      {{ partial "postComment.html" . }}
+    <div class="k9-bleed {{ index $tone (mod (len $b.bands) 2) }}">
+      {{ with .GetTerms "tags" }}
+        <ul class="k9-tags" aria-label="Tags">
+          {{ range . }}<li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>{{ end }}
+        </ul>
+      {{ end }}
+      <div class="k9-comments">
+        {{ partial "comments.html" . }}
+        {{ partial "postComment.html" . }}
+      </div>
     </div>
   </div>
 </article>

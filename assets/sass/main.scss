@@ -510,6 +510,63 @@ $k9-tones: (
 .k9-comment-form .input,
 .k9-comment-form .textarea { font-size: 1rem; } // under 16px, iOS zooms the page on focus
 
+// Section colorways, as on k9-communication.com: every page starts pine
+// (its first section), then a Post's sections take turns, black then pine. Dark bands rescope Bulma's own
+// color variables, so links, borders and strong text follow.
+@mixin k9-dark($bg) {
+  --k9-ink: #fff;
+  --k9-accent: var(--k9-gold);
+  --bulma-body-color: hsl(95, 12%, 90%);
+  --bulma-border: hsla(95, 12%, 90%, 0.2);
+  --bulma-link: var(--k9-ink);
+  --bulma-link-text: var(--k9-accent);
+  --bulma-strong-color: var(--k9-ink);
+  --bulma-text-strong: var(--k9-ink);
+  --bulma-content-heading-color: var(--k9-ink);
+  --bulma-content-table-cell-heading-color: var(--k9-ink);
+  background: $bg;
+  color: var(--bulma-body-color);
+}
+// Surfaces inside a band (side boxes, drawings, flow boxes) take their fills from it.
+@mixin k9-dark-surfaces($main, $bis, $ter) {
+  --bulma-scheme-main: #{$main};
+  --bulma-scheme-main-bis: #{$bis};
+  --bulma-scheme-main-ter: #{$ter};
+  --bulma-text: hsl(95, 12%, 90%);
+}
+$k9-black: hsl(166, 12%, 7%);
+@mixin k9-pine-surfaces { @include k9-dark-surfaces(var(--k9-pine), hsl(166, 31%, 23%), hsl(166, 31%, 28%)); }
+@mixin k9-black-surfaces { @include k9-dark-surfaces($k9-black, hsl(166, 12%, 13%), hsl(166, 12%, 19%)); }
+$k9-dark-bands: ".k9-on-pine, .k9-on-black, main > :first-child";
+
+.k9-on-pine { padding: 4.5rem 1.5rem; @include k9-dark(var(--k9-pine)); }
+.k9-on-black { padding: 4.5rem 1.5rem; @include k9-dark($k9-black); }
+main > :first-child:not(.k9-hero-ripple) { @include k9-dark(var(--k9-pine)); @include k9-pine-surfaces; }
+:is(#{$k9-dark-bands}) :is(.k9-h2, .k9-display, .title, h2, h3, .k9r-title) { color: var(--k9-ink); }
+// Pine buttons would vanish on pine: dark bands use gold.
+:is(#{$k9-dark-bands}) .button.is-primary { background: var(--k9-gold); color: hsl(166, 31%, 14%); }
+:is(#{$k9-dark-bands}) .button.is-text { color: var(--bulma-body-color); }
+
+// Content bands (posts/page.html): tighter than the business site's home page.
+.k9-band { padding: 2.5rem 1.5rem; }
+:is(.k9-band, .k9-bleed).k9-on-pine { @include k9-pine-surfaces; }
+:is(.k9-band, .k9-bleed).k9-on-black { @include k9-black-surfaces; }
+// A band inside a page's column, its color bled out to the window edges.
+.k9-bleed {
+  padding: 2.5rem 0;
+  box-shadow: 0 0 0 100vmax var(--k9-band-bg);
+  clip-path: inset(0 -100vmax);
+}
+.k9-bleed.k9-on-pine { --k9-band-bg: var(--k9-pine); }
+.k9-bleed.k9-on-black { --k9-band-bg: #{$k9-black}; }
+.content .k9-bleed:not(:last-child) { margin-bottom: 0; }
+
+// On a dark band the current chip, tags and comment rules read on gold and the band's own surfaces.
+:is(#{$k9-dark-bands}) .k9-chips a[aria-current="page"] { background: var(--k9-gold); color: hsl(166, 31%, 14%); }
+.k9-bleed > .k9-tags:first-child { margin-top: 0; }
+.k9-bleed .k9-comments { margin-top: 1.5rem; }
+.k9-bleed .k9-tags + .k9-comments, .k9-bleed > .k9-comments:first-child { margin-top: 1.5rem; }
+
 // Footer
 .k9-footer {
   padding: 2rem 1.5rem;

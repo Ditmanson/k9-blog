@@ -511,3 +511,18 @@ class Links(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Bands(unittest.TestCase):
+    # Like k9-communication.com: a pine top, then each ## section of a Post takes a turn, black then pine.
+    def test_post_bands_by_section(self):
+        html = read("posts/escape-and-avoidance/index.html")
+        bands = re.findall(r'<div class="k9-bleed k9-(on-black|on-pine)">\s*<h2', html)
+        self.assertGreaterEqual(len(bands), 3)
+        self.assertEqual(bands, [("on-black", "on-pine")[i % 2] for i in range(len(bands))])
+
+    def test_comments_take_the_next_turn(self):
+        html = read("posts/escape-and-avoidance/index.html")
+        bands = re.findall(r'<div class="k9-bleed k9-(on-black|on-pine)"', html)
+        self.assertIn('class="k9-comments"', html.split('<div class="k9-bleed')[-1])
+        self.assertEqual(bands[-1], ("on-black", "on-pine")[(len(bands) - 1) % 2])
