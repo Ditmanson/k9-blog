@@ -452,6 +452,10 @@ class SeedPosts(unittest.TestCase):
         for _, name in logos:
             self.assertTrue(os.path.exists(os.path.join(ROOT, "static/images/resources", f"{name}.jpg")), name)
 
+    def test_senior_challenge_links_the_youtube_playlist(self):
+        html = read("posts/senior-dog-challenge/index.html")
+        self.assertIn('href="https://www.youtube.com/playlist?list=PLQJYMEhoIgUs"', html)
+
     def test_flat_collar_means_a_job(self):
         html = read("posts/flat-collar/index.html")
         for claim in ("Flat Collars: Not Exactly Useless", "air scent", "fur saver", "tracking, not trailing",

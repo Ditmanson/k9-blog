@@ -12,6 +12,8 @@ We're following Dr. Melanie Uhde's 4-week senior dog challenge, from her Patreon
 
 We used the leash at first, because my dogs didn't have the rear-foot awareness to step back. Spatial pressure would have been better, but with spatial pressure my dogs weren't moving in a straight line. Once the dogs understand rear-foot awareness, I stop using the leash and use only food lures.
 
+## [Watch the whole challenge on YouTube →](https://www.youtube.com/playlist?list=PLQJYMEhoIgUs) {.k9-biglink}
+
 ## Day 2
 
 {{< youtube lh2dBetdb8o >}}
