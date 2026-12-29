@@ -455,6 +455,8 @@ class SeedPosts(unittest.TestCase):
     def test_senior_challenge_links_the_youtube_playlist(self):
         html = read("posts/senior-dog-challenge/index.html")
         self.assertIn('href="https://www.youtube.com/playlist?list=PLQJYMEhoIgUs"', html)
+        for video in ("lh2dBetdb8o", "p4kBVAwu5z4", "Woif4QQD0A8", "O9JGEIS-5aY"):
+            self.assertIn(f'href="https://www.youtube.com/watch?v={video}"', html)
 
     def test_flat_collar_means_a_job(self):
         html = read("posts/flat-collar/index.html")
